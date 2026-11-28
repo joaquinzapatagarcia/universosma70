@@ -1,45 +1,45 @@
 # MAPA SMA70 — SALIDA DE CÁLCULO
 
-Generado: 2026-11-21T14:27:37+01:00  
-Fecha de referencia: 2026-11-21  
+Generado: 2026-11-28T15:11:05+01:00  
+Fecha de referencia: 2026-11-28  
 Estado de publicación: NO APTO
 
 ## Resumen
 
-- Por encima: 3
-- Zona ±5 %: 13
-- Por debajo: 5
+- Por encima: 6
+- Zona ±5 %: 11
+- Por debajo: 4
 - Verificados: 21 de 24
-- Amplitud por encima, excluido MUNDO: 15.0 %
+- Amplitud por encima, excluido MUNDO: 30.0 %
 
 ## Mercados
 
 | Mercado | Cierre semanal | SMA70 | Distancia | Cambio semanal | Estado | Cruce |
 |---|---:|---:|---:|---:|---|---|
-| Corea del Sur · KOSPI | 4869.9600 (2026-11-20) | 5487.0930 | -11.25 % | -7.95 % | below | sale de zona hacia abajo |
-| Taiwán · TAIEX | 36033.2891 (2026-11-20) | 35646.4924 | +1.09 % | -17.50 % | zone | entra en zona desde arriba |
-| España · IBEX 35 | 18873.0996 (2026-11-20) | 17665.9031 | +6.83 % | -5.73 % | above | — |
-| Canadá · S&P/TSX Composite | 33189.8984 (2026-11-20) | 32933.2043 | +0.78 % | -8.08 % | zone | entra en zona desde arriba |
-| Italia · FTSE MIB | 48704.0000 (2026-11-20) | 47008.7286 | +3.61 % | -6.08 % | zone | entra en zona desde arriba |
-| Singapur · Straits Times | 4975.1699 (2026-11-20) | 4935.5937 | +0.80 % | -4.91 % | zone | entra en zona desde arriba |
-| Brasil · Bovespa | 166376.0000 (2026-11-19) | 169115.1286 | -1.62 % | -3.53 % | zone | — |
-| Estados Unidos · S&P 500 | 6910.3901 (2026-11-20) | 7070.6739 | -2.27 % | -8.61 % | zone | entra en zona desde arriba |
-| MUNDO · MSCI ACWI equivalente ponderado | 142.5900 (2026-11-20) | 147.3926 | -3.26 % | -8.65 % | zone | entra en zona desde arriba |
-| Japón · Nikkei 225 | 56436.6484 (2026-11-20) | 56552.9457 | -0.21 % | -7.70 % | zone | entra en zona desde arriba |
-| México · S&P/BMV IPC | 68629.4609 (2026-11-20) | 65535.8467 | +4.72 % | -3.62 % | zone | entra en zona desde arriba |
-| Turquía · BIST 100 | 11131.2998 (2026-11-20) | 12572.4372 | -11.46 % | -6.01 % | below | — |
-| Reino Unido · FTSE 100 | 10346.2998 (2026-11-20) | 10157.4385 | +1.86 % | -5.10 % | zone | entra en zona desde arriba |
+| Corea del Sur · KOSPI | 4915.6802 (2026-11-27) | 5511.6592 | -10.81 % | +0.94 % | below | — |
+| Taiwán · TAIEX | 39308.0781 (2026-11-27) | 35873.9917 | +9.57 % | +9.09 % | above | sale de zona hacia arriba |
+| España · IBEX 35 | 19386.5996 (2026-11-27) | 17739.4645 | +9.29 % | +2.72 % | above | — |
+| Canadá · S&P/TSX Composite | 34839.8984 (2026-11-27) | 33038.1400 | +5.45 % | +4.97 % | above | sale de zona hacia arriba |
+| Italia · FTSE MIB | 49276.0000 (2026-11-27) | 47130.8714 | +4.55 % | +1.17 % | zone | — |
+| Singapur · Straits Times | 4995.2300 (2026-11-27) | 4946.0819 | +0.99 % | +0.40 % | zone | — |
+| Brasil · Bovespa | 176573.0000 (2026-11-27) | 169730.1143 | +4.03 % | +6.13 % | zone | — |
+| Estados Unidos · S&P 500 | 7297.4902 (2026-11-27) | 7083.6574 | +3.02 % | +5.60 % | zone | — |
+| MUNDO · MSCI ACWI equivalente ponderado | 150.5800 (2026-11-27) | 147.6597 | +1.98 % | +5.60 % | zone | — |
+| Japón · Nikkei 225 | 58711.1094 (2026-11-27) | 56799.4440 | +3.37 % | +4.03 % | zone | — |
+| México · S&P/BMV IPC | 71657.8828 (2026-11-27) | 65740.6287 | +9.00 % | +4.41 % | above | sale de zona hacia arriba |
+| Turquía · BIST 100 | 10977.0000 (2026-11-27) | 12577.2143 | -12.72 % | -1.39 % | below | — |
+| Reino Unido · FTSE 100 | 10698.7998 (2026-11-27) | 10179.9885 | +5.10 % | +3.41 % | above | sale de zona hacia arriba |
 | Argentina · S&P Merval | — | — | — | — | unavailable | — |
-| Suiza · SMI | 14572.1396 (2026-11-20) | 13332.8681 | +9.29 % | -3.53 % | above | — |
-| Australia · S&P/ASX 200 | 8592.5996 (2026-11-20) | 8813.8000 | -2.51 % | -5.39 % | zone | — |
-| Hong Kong · Hang Seng | 22410.8008 (2026-11-20) | 25385.3207 | -11.72 % | -5.19 % | below | — |
-| Francia · CAC 40 | 7927.7500 (2026-11-20) | 8122.5770 | -2.40 % | -5.27 % | zone | — |
-| Alemania · DAX | 24802.7793 (2026-11-20) | 24619.3419 | +0.75 % | -7.28 % | zone | entra en zona desde arriba |
-| Sudáfrica · FTSE/JSE All Share | 104638.7969 (2026-11-20) | 112263.0098 | -6.79 % | -6.89 % | below | sale de zona hacia abajo |
+| Suiza · SMI | 14879.9697 (2026-11-27) | 13374.6430 | +11.26 % | +2.11 % | above | — |
+| Australia · S&P/ASX 200 | 8833.5996 (2026-11-27) | 8816.1814 | +0.20 % | +2.80 % | zone | — |
+| Hong Kong · Hang Seng | 22694.7695 (2026-11-27) | 25346.8410 | -10.46 % | +1.27 % | below | — |
+| Francia · CAC 40 | 8156.0898 (2026-11-27) | 8127.1700 | +0.36 % | +2.88 % | zone | — |
+| Alemania · DAX | 25441.2402 (2026-11-27) | 24636.8239 | +3.27 % | +2.57 % | zone | — |
+| Sudáfrica · FTSE/JSE All Share | 108783.2969 (2026-11-27) | 112403.9302 | -3.22 % | +3.96 % | zone | entra en zona desde abajo |
 | Arabia Saudí · Tadawul All Share | — | — | — | — | unavailable | — |
 | China · CSI 300 | — | — | — | — | unavailable | — |
-| India · Nifty 50 | 25800.5996 (2026-11-20) | 24533.7700 | +5.16 % | +2.61 % | above | sale de zona hacia arriba |
-| Indonesia · Jakarta Composite | 5146.3262 (2026-11-20) | 7198.4865 | -28.51 % | -3.71 % | below | — |
+| India · Nifty 50 | 25607.1992 (2026-11-27) | 24544.7728 | +4.33 % | -0.75 % | zone | entra en zona desde arriba |
+| Indonesia · Jakarta Composite | 5338.4570 (2026-11-27) | 7166.9859 | -25.51 % | +3.73 % | below | — |
 
 ## Regla de seguridad
 
